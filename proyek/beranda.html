@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda - Universitas Amikom</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #800080;
+      margin: 20px;
+      border-top-left-radius: 30px;
+      border-bottom-left-radius: 30px;
+      padding: 15px 30px;
+    }
+
+    .header-title {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .header-title img {
+      height: 60px;
+      margin-right: 15px;
+    }
+
+    .creative-text {
+      font-style: italic;
+      font-size: 14px;
+      color: white;
+      margin-top: 5px;
+    }
+
+    .header-right {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: white;
+      font-size: 16px;
+      gap: 5px;
+    }
+
+    .header-right img {
+      height: 30px;
+    }
+
+    .main-container {
+      display: flex;
+      height: calc(100vh - 120px);
+      margin: 0 20px 20px 20px;
+      overflow: hidden;
+    }
+
+    .sidebar {
+      background-color: #ffa500;
+      width: 250px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+      border-left: 5px solid #800080;
+      border-top: 5px solid #800080;
+      border-right: 5px solid #800080;
+      padding: 20px 0;
+      margin-right: 20px;
+      height: 100%;
+      overflow-y: auto;
+    }
+
+    .sidebar-profile {
+      text-align: center;
+    }
+
+    .sidebar-profile img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .sidebar-profile p {
+      font-size: 14px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .menu-item {
+      width: 90%;
+      padding: 10px;
+      color: white;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    .menu-item:hover {
+      background-color: #800080;
+    }
+
+    .menu-item img {
+      width: 20px;
+      margin-right: 10px;
+    }
+
+    .logo-footer {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
+    .logo-footer img {
+      width: 120px;
+    }
+
+    .content {
+      flex-grow: 1;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-gap: 20px;
+      padding-right: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <div class="header-container">
+    <div class="header-title">
+      <img src="amikomputih.png" alt="Logo">
+      <div>
+        UNIVERSITAS AMIKOM YOGYAKARTA<br>
+        <span class="creative-text">"creative economy park"</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <img src="user.png" alt="User Icon">
+      <span>USER</span>
+    </div>
+  </div>
+
+  <div class="main-container">
+    <div class="sidebar">
+      <div class="sidebar-profile">
+        <img src="profil.jpg" alt="Foto Profile">
+        <p>FARIL TSANI NUR ROHIM</p>
+        <p>24.01.5158</p>
+      </div>
+      <a href="beranda.html" class="menu-item"><img src="home.png"> HOME PAGE</a>
+      <a href="dashboard.html" class="menu-item"><img src="dashboard.png"> DASHBOARD</a>
+      <a href="internship.html" class="menu-item"><img src="internship.png"> INTERNSHIP</a>
+      <a href="email.html" class="menu-item"><img src="email.png"> E-Mail</a>
+      <a href="perkuliahan.html" class="menu-item"><img src="book.png"> PERKULIAHAN</a>
+      <a href="informasi-ujian.html" class="menu-item"><img src="ujian.png"> INFORMASI UJIAN</a>
+      <a href="pembayaran.html" class="menu-item"><img src="cash.png"> PEMBAYARAN</a>
+      <div class="logo-footer">
+        <img src="amikom2.png" alt="Logo Amikom">
+      </div>
+    </div>
+    <div class="content">
+      <div class="card">
+        <img src="sarasehan.png" alt="Sarasehan Komunitas">
+      </div>
+      <div class="card">
+        <img src="ppm.jpg" alt="PPM Mahasiswa Baru">
+      </div>
+      <div class="card" style="grid-column: span 2;">
+        <img src="amikom2.png" alt="Foto Mahasiswa">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

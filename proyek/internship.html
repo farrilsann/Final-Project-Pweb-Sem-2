@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internship - Universitas Amikom</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #800080;
+      margin: 20px;
+      border-radius: 30px 0 0 30px;
+      padding: 15px 30px;
+    }
+
+    .header-title {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .header-title img {
+      height: 60px;
+      margin-right: 15px;
+    }
+
+    .creative-text {
+      font-style: italic;
+      font-size: 14px;
+      color: white;
+    }
+
+    .header-right {
+      text-align: center;
+      color: white;
+    }
+
+    .header-right img {
+      height: 35px;
+      margin-bottom: 5px;
+    }
+
+    .main-container {
+      display: flex;
+      margin: 0 20px 20px 20px;
+    }
+
+    .sidebar {
+      background-color: #ffa500;
+      width: 250px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-radius: 30px 30px 0 0;
+      border: 5px solid #800080;
+      border-bottom: none;
+      padding: 20px 0;
+      height: 100%;
+    }
+
+    .sidebar-profile {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .sidebar-profile img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .sidebar-profile p {
+      font-size: 14px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .menu-item {
+      width: 90%;
+      padding: 10px;
+      color: white;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    .menu-item:hover,
+    .menu-item.active {
+      background-color: #4a0056;
+    }
+
+    .menu-item img {
+      width: 20px;
+      margin-right: 10px;
+    }
+
+    .logo-footer {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
+    .logo-footer img {
+      width: 120px;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 20px;
+    }
+
+    .title-text {
+      text-align: center;
+      color: #800080;
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .category-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+
+    .category-tabs span {
+      font-weight: bold;
+      color: #800080;
+    }
+
+    .category-tabs .filter {
+      color: orange;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 2px solid #800080;
+      border-radius: 15px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card-title {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .tags {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      background-color: #800080;
+      color: white;
+      padding: 3px 10px;
+      border-radius: 10px;
+      font-size: 10px;
+    }
+
+    .location {
+      font-size: 12px;
+      color: #777;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .apply-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    .apply-btn {
+      background-color: white;
+      color: #800080;
+      border: 2px solid #800080;
+      padding: 5px 10px;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .salary {
+      color: orange;
+      font-weight: bold;
+    }
+
+    .load-more {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .load-more button {
+      background: #800080;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      background-color: #fff;
+      padding: 30px 10px;
+      font-size: 12px;
+      color: #444;
+    }
+
+    .footer div {
+      flex: 1;
+      padding: 10px;
+      min-width: 150px;
+    }
+
+    .footer h4 {
+      color: #800080;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header-container">
+    <div class="header-title">
+      <img src="amikomputih.png" alt="Logo">
+      <div>
+        UNIVERSITAS AMIKOM YOGYAKARTA<br>
+        <span class="creative-text">"Creative Economy Park"</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <img src="user.png" alt="User Icon"><br>
+      USER
+    </div>
+  </div>
+
+  <div class="main-container">
+    <div class="sidebar">
+      <div class="sidebar-profile">
+        <img src="profil.jpg" alt="Profile">
+        <p>FARIL TSANI NUR ROHIM</p>
+        <p>24.01.5158</p>
+      </div>
+      <a href="beranda.html" class="menu-item"><img src="home.png"> HOME PAGE</a>
+      <a href="dashboard.html" class="menu-item"><img src="dashboard.png"> DASHBOARD</a>
+      <a href="internship.html" class="menu-item"><img src="internship.png"> INTERNSHIP</a>
+      <a href="email.html" class="menu-item"><img src="email.png"> E-Mail</a>
+      <a href="perkuliahan.html" class="menu-item"><img src="book.png"> PERKULIAHAN</a>
+      <a href="informasi-ujian.html" class="menu-item"><img src="ujian.png"> INFORMASI UJIAN</a>
+      <a href="pembayaran.html" class="menu-item"><img src="cash.png"> PEMBAYARAN</a>
+      <div class="logo-footer">
+        <img src="amikom2.png" alt="Logo Amikom">
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="title-text">Find the perfect internship to jumpstart your career</div>
+
+      <div class="category-tabs">
+        <span>MARKETING</span>
+        <span>BUSINESS</span>
+        <span>UI/UX DESIGN</span>
+        <span>WEB DEV</span>
+        <span>MOBILE DEV</span>
+        <span class="filter">FILTER CATEGORY</span>
+      </div>
+
+      <div class="cards">
+        <!-- Card Template -->
+        <div class="card">
+          <div class="card-title">Magang Website Developer</div>
+          <div class="tags">
+            <div class="tag">Tag 1</div>
+            <div class="tag">Tag 2</div>
+            <div class="tag">Tag 3</div>
+            <div class="tag">+3</div>
+          </div>
+          <div class="location">
+            <img src="location.png" alt="" style="width:12px;"> Universitas Amikom Yogyakarta, Depok
+          </div>
+          <div class="apply-row">
+            <a href="internship2.html"<button class="apply-btn">Apply Now</button></a>
+            <div class="salary">Rp 1jt - 2jt</div>
+          </div>
+        </div>
+        <!-- Copy card as needed -->
+      </div>
+
+      <div class="load-more">
+        <button>Load More Internship</button>
+      </div>
+
+      <div class="footer">
+        <div>
+          <h4>LOGO</h4>
+          Lorem ipsum dolor sit amet consectetur.
+        </div>
+        <div>
+          <h4>Internship Programs</h4>
+          Lorem ipsum<br>Lorem ipsum<br>Lorem ipsum
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          Lorem ipsum<br>Lorem ipsum<br>Lorem ipsum
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          Lorem ipsum<br>Lorem ipsum<br>Lorem ipsum
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
